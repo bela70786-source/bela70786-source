@@ -31,7 +31,6 @@ Olá! Sou estudante de Informática e uma pessoa movida pela criatividade, pela 
 - Design gráfico
 - Identidade visual
 - Design digital
-- UI/UX Design
 - Desenvolvimento Front-End
 - Criação de conteúdo
 - Arte digital
