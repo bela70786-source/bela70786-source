@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/26/3f/ad/263fad39af01edfcdb811aa094c98ad1.jpg" width="180" />
+<img src="https://i.pinimg.com/736x/26/3f/ad/263fad39af01edfcdb811aa094c98ad1.jpg" width="250" />
 
 # 𖤐 Olá, seja bem-vindo(a) ao meu universo! 
 
