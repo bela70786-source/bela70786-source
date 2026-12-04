@@ -12,7 +12,7 @@
 
 *Transformando ideias em experiências visuais.*
 
-ζ͜͡𝕲𝖍𝖔𝖘𝖙 𔓎
+⫘⫘⫘⫘⫘ ζ͜͡𝕲𝖍𝖔𝖘𝖙 𔓎 ⫘⫘⫘⫘⫘
 
 </div>
 
