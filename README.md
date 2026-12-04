@@ -5,40 +5,62 @@
     src="https://github.com/user-attachments/assets/757fedc0-aac3-4ea5-8925-18be5f940939"
 />
 
+
 <div align="center">
 
+# 𖤐 Olá, seja bem-vindo(a) ao meu universo!
 
-# 𖤐 Olá, seja bem-vindo(a) ao meu universo! 
+### ୨୧ Design • Tecnologia • Arte • Criatividade
 
-`୨୧` Tecnologia, arte e criatividade `୨୧`
+*"Transformando ideias em experiências visuais."*
 
 </div>
 
 ---
 
-<img align="right" width="150" src="https://i.pinimg.com/736x/26/3f/ad/263fad39af01edfcdb811aa094c98ad1.jpg" />
+## ⛧ Sobre mim
 
-### ⛧ Sobre mim
+Olá! Sou estudante de Informática e uma pessoa movida pela criatividade, pela arte e pela vontade de aprender.
 
-- 🎓 Estudante de Informática.
-- 💻 Explorando o desenvolvimento web e a programação.
-- 🎨 Apaixonada por desenho, arte e ilustração.
-- 🖌️ Interessada em design e identidade visual.
-- 📱 Gosto de social media e criação de conteúdo.
-- ♡ Sempre buscando aprender, criar e evoluir.
+- 🎨 Apaixonada por desenho, ilustração e expressão artística.
+- 🖌️ Tenho grande interesse por design gráfico e identidade visual.
+- 🖥️ Quero construir minha carreira na área de design.
+- 📱 Gosto de social media, criação de conteúdo e comunicação visual.
+- 💻 Também estou explorando o desenvolvimento web e a programação.
+- 📚 Sempre buscando aprender, experimentar e desenvolver novas habilidades.
 
-### ✦ Tecnologias
+## ✦ Áreas de interesse
 
-<img src="https://skillicons.dev/icons?i=html,css,js,mysql,git,github" />
+- Design gráfico
+- Identidade visual
+- Design digital
+- Social Media
+- Criação de conteúdo
+- Desenvolvimento web
+- Ilustração e arte digital
 
-### 𖤐 Um pouco de mim
-
-Acredito que a criatividade está presente em tudo o que fazemos. Gosto de transformar ideias em projetos, explorar diferentes estilos e encontrar minha própria identidade entre a arte e a tecnologia.
+## 𖤐 Tecnologias
 
 <div align="center">
 
-`✦` Criando, aprendendo e deixando minha marca. `✦`
+<img src="https://skillicons.dev/icons?i=html,css,js,mysql,git,github" />
 
-**୨୧ Obrigada pela visita! ୨୧**
+</div>
+
+## ⛧ Um pouco sobre minha visão
+
+Acredito que o design vai muito além da estética: é uma forma de comunicar, transmitir ideias e criar experiências.
+
+Gosto de explorar diferentes estilos, brincar com cores, formas e composições. Quero unir minha criatividade ao conhecimento técnico para desenvolver projetos que tenham identidade e propósito.
+
+---
+
+<div align="center">
+
+### ୨୧ Obrigada por visitar meu perfil! 
+
+`✦` Criatividade em cada detalhe. `✦`
+
+**𖤐 Sempre criando, aprendendo e evoluindo.**
 
 </div>
