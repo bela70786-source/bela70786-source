@@ -7,9 +7,7 @@
 <div align="center">
 
 # ✦ Olá, seja bem-vindo(a) ao meu universo!
-             ⫘⫘⫘⫘⫘⫘     
-             𒄆𓁹✞𒀱✞𓁹𒄆
-             ⫘⫘⫘⫘⫘⫘
+        
 ### DESIGN • TECNOLOGIA • ARTE • CRIATIVIDADE
 
 *Transformando ideias em experiências visuais.*
