@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src=""C:\Users\rober\Downloads\banner.png.png""
+    src="./banner.github.png"
     width="100%"
     alt="Banner floral em preto e branco"
   />
