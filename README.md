@@ -10,7 +10,7 @@
 
 # 𖤐 Olá, seja bem-vindo(a) ao meu universo!
 
-### ୨୧ Design • Tecnologia • Arte • Criatividade
+### ✩₊˚.⋆☾⋆⁺₊✧ Design • Tecnologia • Arte • Criatividade ✩₊˚.⋆☾⋆⁺₊✧
 
 *"Transformando ideias em experiências visuais."*
 
