@@ -5,53 +5,41 @@
     src="https://github.com/user-attachments/assets/757fedc0-aac3-4ea5-8925-18be5f940939"
 />
 
-
 <div align="center">
 
-# Olá, eu sou estudante de Informática! 🖤
+<img src="https://i.pinimg.com/736x/26/3f/ad/263fad39af01edfcdb811aa094c98ad1.jpg" width="180" />
 
-### Tecnologia • Design • Arte • Criatividade
+# 𖤐 Olá, seja bem-vindo(a) ao meu universo! 
 
-</div>
-
-<img align="right" width="180" src="https://i.imgflip.com/65efzo.gif" />
-
-## ✦ Sobre mim
-
-- 🎓 Estudante de Informática.
-- 💻 Explorando o mundo da programação e do desenvolvimento web.
-- 🎨 Apaixonada por arte, desenho e criatividade.
-- 🖌️ Interessada em design gráfico e identidade visual.
-- 📱 Gosto de social media, criação de conteúdo e comunicação digital.
-- 📚 Sempre buscando aprender coisas novas e desenvolver minhas habilidades.
-
-## ✦ Tecnologias
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,git,github,vscode" />
-</div>
-
-## ✦ Minha jornada
-
-Unindo tecnologia, design e criatividade, busco transformar ideias em projetos, explorar novas possibilidades e construir minha própria identidade no mundo digital.
-
-<div align="center">
-
-*"Criatividade para imaginar, tecnologia para transformar."* 🖤
+`୨୧` Tecnologia, arte e criatividade `୨୧`
 
 </div>
 
 ---
 
-## ✦ My Contributions
+<img align="right" width="150" src="https://i.pinimg.com/736x/26/3f/ad/263fad39af01edfcdb811aa094c98ad1.jpg" />
+
+### ⛧ Sobre mim
+
+- 🎓 Estudante de Informática.
+- 💻 Explorando o desenvolvimento web e a programação.
+- 🎨 Apaixonada por desenho, arte e ilustração.
+- 🖌️ Interessada em design e identidade visual.
+- 📱 Gosto de social media e criação de conteúdo.
+- ♡ Sempre buscando aprender, criar e evoluir.
+
+### ✦ Tecnologias
+
+<img src="https://skillicons.dev/icons?i=html,css,js,mysql,git,github" />
+
+### 𖤐 Um pouco de mim
+
+Acredito que a criatividade está presente em tudo o que fazemos. Gosto de transformar ideias em projetos, explorar diferentes estilos e encontrar minha própria identidade entre a arte e a tecnologia.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="Pacman contribution graph" width="100%" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+`✦` Criando, aprendendo e deixando minha marca. `✦`
+
+**୨୧ Obrigada pela visita! ୨୧**
 
 </div>
-
