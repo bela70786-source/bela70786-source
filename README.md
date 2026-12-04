@@ -1,9 +1,8 @@
 <div align="center">
-  <img 
-    width="85%" 
-    height="auto" 
-    alt="banner png" 
-    src="https://github.com/user-attachments/assets/757fedc0-aac3-4ea5-8925-18be5f940939"
+  <img
+    src=""C:\Users\rober\Downloads\banner.png.png""
+    width="100%"
+    alt="Banner floral em preto e branco"
   />
 </div>
 <div align="center">
