@@ -5,62 +5,66 @@
     src="https://github.com/user-attachments/assets/757fedc0-aac3-4ea5-8925-18be5f940939"
 />
 
+# ✦ Olá, seja bem-vindo(a) ao meu universo!
 
-<div align="center">
+### DESIGN • TECNOLOGIA • ARTE • CRIATIVIDADE
 
-# 𖤐 Olá, seja bem-vindo(a) ao meu universo!
-
-### ✩₊˚.⋆☾⋆⁺₊✧ Design • Tecnologia • Arte • Criatividade ✩₊˚.⋆☾⋆⁺₊✧
-
-*"Transformando ideias em experiências visuais."*
-
-</div>
+*Transformando ideias em experiências visuais.*
 
 ---
 
-## ⛧ Sobre mim
+## ✧ Sobre mim
 
 Olá! Sou estudante de Informática e uma pessoa movida pela criatividade, pela arte e pela vontade de aprender.
 
 - 🎨 Apaixonada por desenho, ilustração e expressão artística.
-- 🖌️ Tenho grande interesse por design gráfico e identidade visual.
-- 🖥️ Quero construir minha carreira na área de design.
-- 📱 Gosto de social media, criação de conteúdo e comunicação visual.
-- 💻 Também estou explorando o desenvolvimento web e a programação.
-- 📚 Sempre buscando aprender, experimentar e desenvolver novas habilidades.
+- ✦ Interessada em design gráfico e identidade visual.
+- 💻 Explorando o universo do desenvolvimento web.
+- 📷 Gosto de criar, experimentar e compartilhar ideias.
+- 🚀 Sempre buscando aprender e desenvolver novas habilidades.
 
-## ✦ Áreas de interesse
+## ✧ Áreas de interesse
 
 - Design gráfico
 - Identidade visual
 - Design digital
-- Social Media
+- UI/UX Design
+- Desenvolvimento Front-End
 - Criação de conteúdo
-- Desenvolvimento web
-- Ilustração e arte digital
+- Arte digital
 
-## 𖤐 Tecnologias
+## ✧ Tecnologias e ferramentas
 
-<div align="center">
+**Desenvolvimento**
+- HTML5
+- CSS3
+- JavaScript
+- MySQL
 
-<img src="https://skillicons.dev/icons?i=html,css,js,mysql,git,github" />
+**Ferramentas**
+- Git
+- GitHub
+- Visual Studio Code
+- Figma
 
-</div>
-
-## ⛧ Um pouco sobre minha visão
+## ✧ Um pouco sobre minha visão
 
 Acredito que o design vai muito além da estética: é uma forma de comunicar, transmitir ideias e criar experiências.
 
 Gosto de explorar diferentes estilos, brincar com cores, formas e composições. Quero unir minha criatividade ao conhecimento técnico para desenvolver projetos que tenham identidade e propósito.
 
+## ✧ Meus objetivos
+
+- Aprimorar minhas habilidades em design.
+- Desenvolver projetos criativos e funcionais.
+- Aprender novas tecnologias.
+- Construir minha identidade profissional.
+- Transformar ideias em projetos reais.
+
 ---
 
-<div align="center">
+### ✦ Obrigada por visitar meu perfil!
 
-### ୨୧ Obrigada por visitar meu perfil! 
+*Criatividade em cada detalhe. Evolução em cada projeto.*
 
-`✦` Criatividade em cada detalhe. `✦`
-
-**𖤐 Sempre criando, aprendendo e evoluindo.**
-
-</div>
+**Design with purpose. Create with passion.** 🖤
